@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кольорові миші</title>
+<meta name="claude:search" content="Яскравий інтерактивний урок до вірша Ліни Костенко «Кольорові миші» для 6 класу. Розповідь про поетесу й те, як з'явився вірш, мальований мультфільм-переказ із кленовим листям, мишками з листя і кольоровим котом, вікторина з 12 запитань і творчі завдання. Схоже на ілюстровану дитячу книжку або шкільний урок літератури.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pangolin&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#17120f);--ink:light-dark(#2a1a12,#fbeee2);--soft:light-dark(#6b5446,#cdb8a8);--sun:light-dark(#ffc53d,#5a3a08);--red:light-dark(#e5432d,#8f2414);--grey:light-dark(#4a4e57,#24262b);--teal:light-dark(#11a39a,#0b524d);--card:light-dark(#fff,#241b16);--line:light-dark(#f1e3d6,#3a2d24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Pangolin,Nunito,cursive;font-weight:400;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:26px}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+p{max-width:68ch}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #2f9bff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ГЕРОЙ -->
+<style>
+#hero{background:var(--sun);padding-bottom:0;overflow:hidden}
+#hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center}
+#hero h1{font-size:clamp(48px,8vw,96px);color:light-dark(#7a1f0e,#ffd9a8)}
+#hero .by{font-size:22px;font-weight:900;margin:0 0 10px}
+#hero p{font-size:18px}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 30px}
+nav a{background:var(--ink);color:var(--bg);text-decoration:none;font-weight:700;padding:10px 18px;border-radius:30px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:var(--red);color:#fff}
+#hero svg{width:100%;height:auto;display:block}
+.hrun{animation:hrun 9s linear infinite}
+@keyframes hrun{from{transform:translateX(-140px)}to{transform:translateX(760px)}}
+.bob{animation:bob .35s ease-in-out infinite alternate;transform-box:fill-box}
+@keyframes bob{to{transform:translateY(-4px)}}
+.sway{animation:sway 4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes sway{from{transform:rotate(-8deg)}to{transform:rotate(10deg)}}
+@media(max-width:760px){#hero .wrap{grid-template-columns:1fr}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="leaf" viewBox="0 0 100 100"><path d="M50 4 58 28 75 16 71 40 96 37 81 54 89 62 60 66 53 96H47L40 66 11 62 19 54 4 37 29 40 25 16 42 28Z" fill="currentColor"/><path d="M50 30V96M50 66 30 46M50 66 70 46" stroke="#0003" stroke-width="2.5" fill="none"/></symbol>
+  <symbol id="mouse" viewBox="0 0 90 50"><path d="M15 34C2 34 2 18 10 16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M14 38C12 16 46 4 66 20L85 31C87 33 85 36 81 37Z" fill="currentColor"/><path d="M18 35Q48 27 80 34M34 31 40 19M50 29 56 15M64 30 66 21" stroke="#0003" stroke-width="1.6" fill="none"/><ellipse cx="60" cy="15" rx="7" ry="9" fill="currentColor" stroke="#0002" stroke-width="2"/><circle cx="71" cy="26" r="2.4" fill="#222"/><circle cx="85" cy="33" r="2.2" fill="#3a2a22"/><path d="M28 38v6M56 37v6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="anna" viewBox="0 0 60 130"><rect x="21" y="106" width="6" height="20" rx="2" fill="#6b4632"/><rect x="33" y="106" width="6" height="20" rx="2" fill="#6b4632"/><path d="M12 112 48 112 41 56H19Z" fill="#2f9bff"/><path d="M19 56H41L44 76H16Z" fill="#1f7fd6"/><path d="M22 70 30 108 38 70Z" fill="#fff" opacity=".85"/><path d="M19 60 8 86M41 60 52 86" stroke="#f6c9a0" stroke-width="6" stroke-linecap="round"/><circle cx="30" cy="40" r="15" fill="#f6c9a0"/><path d="M15 40Q14 23 30 23Q46 23 45 40Q41 30 30 30Q19 30 15 40Z" fill="#8a4b20"/><path d="M16 42Q10 58 14 74M44 42Q50 58 46 74" stroke="#8a4b20" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="14" cy="75" r="3.5" fill="#e5432d"/><circle cx="46" cy="75" r="3.5" fill="#e5432d"/><circle cx="25" cy="41" r="1.8" fill="#2a1a12"/><circle cx="35" cy="41" r="1.8" fill="#2a1a12"/><circle cx="21" cy="46" r="3" fill="#ff9e9e" opacity=".6"/><circle cx="39" cy="46" r="3" fill="#ff9e9e" opacity=".6"/><path d="M26 48Q30 51 34 48" stroke="#a04030" stroke-width="1.6" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="sad" viewBox="0 0 60 130"><use href="#anna" width="60" height="130"/><rect x="22" y="44" width="16" height="7" fill="#f6c9a0"/><path d="M26 50Q30 47 34 50" stroke="#a04030" stroke-width="1.6" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="nei" viewBox="0 0 90 170"><rect x="30" y="140" width="10" height="28" fill="#3b2a20"/><rect x="50" y="140" width="10" height="28" fill="#3b2a20"/><path d="M14 144H76L68 62H22Z" fill="#7a5b44"/><rect x="20" y="100" width="50" height="8" fill="#3b2a20"/><path d="M45 62V144" stroke="#5c4433" stroke-width="2"/><circle cx="45" cy="44" r="20" fill="#ef8a6a"/><path d="M27 50Q45 82 63 50Q58 60 45 60Q32 60 27 50Z" fill="#6b4632"/><path d="M22 30H68L62 14H28Z" fill="#2e241e"/><rect x="16" y="28" width="58" height="6" rx="3" fill="#2e241e"/><path d="M32 38 42 42M58 38 48 42" stroke="#2a1a12" stroke-width="3" stroke-linecap="round"/><circle cx="38" cy="45" r="2" fill="#2a1a12"/><circle cx="52" cy="45" r="2" fill="#2a1a12"/><path d="M39 55Q45 51 51 55" stroke="#6a1a10" stroke-width="2.4" fill="none"/></symbol>
+  <symbol id="judge" viewBox="0 0 100 170"><path d="M8 170 20 70H80L92 170Z" fill="#1d1d22"/><path d="M38 70 50 96 62 70Z" fill="#f2f2f2"/><circle cx="26" cy="52" r="9" fill="#b9bcc2"/><circle cx="74" cy="52" r="9" fill="#b9bcc2"/><circle cx="26" cy="66" r="8" fill="#b9bcc2"/><circle cx="74" cy="66" r="8" fill="#b9bcc2"/><circle cx="50" cy="48" r="20" fill="#e9c4a6"/><rect x="28" y="18" width="44" height="14" fill="#1d1d22"/><path d="M24 32H76V28H24Z" fill="#1d1d22"/><path d="M38 41 46 44M62 41 54 44" stroke="#333" stroke-width="3" stroke-linecap="round"/><circle cx="42" cy="48" r="5" fill="none" stroke="#333" stroke-width="1.6"/><circle cx="58" cy="48" r="5" fill="none" stroke="#333" stroke-width="1.6"/><path d="M47 48H53" stroke="#333" stroke-width="1.6"/><path d="M43 60H57" stroke="#6a3a30" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="cat" viewBox="0 0 100 80"><path d="M14 40Q-4 20 10 8" stroke="#2f9bff" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="44" cy="50" rx="32" ry="20" fill="#ff8a1f"/><ellipse cx="34" cy="46" rx="10" ry="8" fill="#ff6fae"/><ellipse cx="56" cy="56" rx="9" ry="7" fill="#19b39a"/><ellipse cx="44" cy="38" rx="6" ry="5" fill="#ffd23d"/><rect x="22" y="62" width="8" height="14" rx="4" fill="#ff8a1f"/><rect x="58" y="62" width="8" height="14" rx="4" fill="#ff8a1f"/><circle cx="78" cy="34" r="17" fill="#ff8a1f"/><path d="M64 26 66 8 76 20ZM92 26 90 8 80 20Z" fill="#ff8a1f"/><path d="M67 22 68 13 73 19ZM89 22 88 13 83 19Z" fill="#ff6fae"/><ellipse cx="72" cy="33" rx="3.4" ry="4.4" fill="#26c281"/><ellipse cx="85" cy="33" rx="3.4" ry="4.4" fill="#26c281"/><circle cx="72" cy="33" r="1.4" fill="#111"/><circle cx="85" cy="33" r="1.4" fill="#111"/><path d="M76 40 78.5 43 81 40Z" fill="#c2185b"/><path d="M62 40H48M62 44H50M94 40h12M94 44h10" stroke="#5a3a20" stroke-width="1.2"/></symbol>
+  <symbol id="hall" viewBox="0 0 800 450"><rect width="800" height="450" fill="#8e9198"/><rect width="800" height="70" fill="#7a7d84"/><path d="M0 340H800V450H0Z" fill="#6c6f75"/><path d="M0 340H800" stroke="#5a5d62" stroke-width="4"/><g stroke="#62656b" stroke-width="2"><path d="M0 380H800M0 420H800M100 340 60 450M260 340 240 450M420 340 420 450M580 340 600 450M740 340 780 450"/></g><path d="M600 260V120Q600 70 660 70Q720 70 720 120V260Z" fill="#c9d3d8"/><circle cx="650" cy="125" r="22" fill="#e3e88a"/><path d="M630 260V170M630 200 612 178M630 190 650 160M690 260V150M690 180 712 150M690 200 670 176M690 170 700 140" stroke="#5b5f63" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M600 260V120Q600 70 660 70Q720 70 720 120V260ZM660 70V260M600 165H720" fill="none" stroke="#55585e" stroke-width="7"/><rect x="380" y="90" width="44" height="58" rx="4" fill="#a89a6a" stroke="#6e6648" stroke-width="4"/><circle cx="402" cy="112" r="9" fill="#d7c98f"/><rect x="390" y="124" width="24" height="16" rx="6" fill="#7f7458"/></symbol>
+ </defs>
+</svg>
+<header id="hero" class="band">
+ <div class="wrap">
+  <div>
+   <p class="by">Ліна Костенко</p>
+   <h1>Кольорові миші</h1>
+   <p>Вірш про десятирічну Анну, яка вміла робити мишей із кленового листя, і про сірих дорослих, яким це дуже не сподобалося. Тут на тебе чекають історія вірша, мультфільм, вікторина й творчі завдання.</p>
+   <nav aria-label="Розділи">
+    <a href="#story">Історія вірша</a><a href="#film">Мультфільм</a><a href="#quiz">Вікторина</a><a href="#tasks">Творчі завдання</a>
+   </nav>
+  </div>
+  <svg viewBox="0 0 700 460" role="img" aria-label="Дівчинка Анна під кленом, а повз біжать мишки з різнокольорового листя">
+   <defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#fff1c2"/></linearGradient></defs>
+   <path d="M40 460V140Q40 20 200 20H560Q680 20 680 140V460Z" fill="url(#hs)"/>
+   <path d="M40 360Q200 320 360 350T680 330V460H40Z" fill="#f0a93b"/>
+   <path d="M40 400Q240 370 420 395T680 385V460H40Z" fill="#e58a2a"/>
+   <path d="M150 360Q160 250 140 170" stroke="#6b3f22" stroke-width="26" fill="none" stroke-linecap="round"/>
+   <path d="M146 240 90 190M144 210 200 160" stroke="#6b3f22" stroke-width="12" stroke-linecap="round"/>
+   <circle cx="90" cy="150" r="70" fill="#e5432d"/><circle cx="190" cy="120" r="80" fill="#ff8a1f"/><circle cx="140" cy="70" r="55" fill="#ffc53d"/><circle cx="240" cy="190" r="45" fill="#e5432d"/><circle cx="60" cy="220" r="40" fill="#ffb000"/>
+   <g class="sway"><use href="#leaf" x="300" y="60" width="44" height="44" color="#e5432d"/></g>
+   <g class="sway" style="animation-delay:-2s"><use href="#leaf" x="420" y="110" width="34" height="34" color="#ffb000"/></g>
+   <g class="sway" style="animation-delay:-1s"><use href="#leaf" x="560" y="60" width="50" height="50" color="#ff6fae"/></g>
+   <g class="sway"><use href="#leaf" x="360" y="200" width="30" height="30" color="#19b39a"/></g>
+   <use href="#leaf" x="230" y="352" width="40" height="40" color="#c4321f"/><use href="#leaf" x="270" y="362" width="34" height="34" color="#ffd23d"/><use href="#leaf" x="205" y="372" width="30" height="30" color="#ff6fae"/>
+   <use href="#anna" x="250" y="236" width="80" height="174"/>
+   <g class="hrun"><g class="bob"><use href="#mouse" x="0" y="376" width="94" height="54" color="#e5432d"/></g></g>
+   <g class="hrun" style="animation-delay:-1.6s"><g class="bob"><use href="#mouse" x="0" y="388" width="81" height="45" color="#2f9bff"/></g></g>
+   <g class="hrun" style="animation-delay:-3.4s"><g class="bob"><use href="#mouse" x="0" y="380" width="89" height="51" color="#19b39a"/></g></g>
+   <g class="hrun" style="animation-delay:-5.2s"><g class="bob"><use href="#mouse" x="0" y="390" width="78" height="43" color="#ff6fae"/></g></g>
+   <g class="hrun" style="animation-delay:-7s"><g class="bob"><use href="#mouse" x="0" y="382" width="86" height="48" color="#8bc34a"/></g></g>
+  </svg>
+ </div>
+</header>
+
+<!-- ІСТОРІЯ -->
+<style>
+#story .lead{font-size:19px}
+.tl{display:grid;gap:0;margin:30px 0 10px;border-left:6px solid var(--sun);padding-left:22px}
+.tl div{position:relative;padding:0 0 26px}
+.tl div::before{content:"";position:absolute;left:-36px;top:6px;width:22px;height:22px;border-radius:50%;background:var(--red);border:4px solid var(--bg)}
+.tl b{font-family:Pangolin,cursive;font-weight:400;font-size:30px;color:var(--red);display:block;line-height:1.1}
+.tl strong{font-size:19px}
+.tl p{margin:.2em 0 0}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:24px}
+.how article{background:var(--card);border:3px solid var(--line);border-radius:24px;padding:22px}
+.how svg{width:100%;height:150px;display:block;margin-bottom:10px}
+.note{background:light-dark(#fff6d8,#2e2410);border-radius:16px;padding:14px 18px;font-size:15px;color:var(--soft);margin-top:24px;max-width:none}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+</style>
+<section id="story" class="band">
+ <div class="wrap">
+  <h2>Як з'явився цей вірш</h2>
+  <div class="cols">
+   <div>
+    <p class="lead">Щоб зрозуміти Анну з «Кольорових мишей», варто спершу познайомитися з її авторкою. Ліна Василівна Костенко народилася 19 березня 1930 року в містечку Ржищів на Київщині, у родині вчителів. Її називають однією з найвідоміших українських поетес.</p>
+    <p>Ліна Костенко належить до <strong>шістдесятників</strong>: так називають молодих поетів, художників і науковців 1960-х років, які хотіли писати чесно й вільно, а не так, як наказувала радянська влада. За це їм часто доводилося дорого платити.</p>
+   </div>
+   <div class="tl">
+    <div><b>1930</b><strong>Дівчинка з Ржищева</strong><p>Народилася в учительській родині; згодом сім'я переїхала до Києва.</p></div>
+    <div><b>1956</b><strong>Навчання</strong><p>Закінчила Літературний інститут у Москві.</p></div>
+    <div><b>1957–1958</b><strong>Перші книжки</strong><p>Виходять збірки «Проміння землі» та «Вітрила». Читачі закохуються в її вірші.</p></div>
+    <div><b>1963</b><strong>Сірі часи</strong><p>Збірку «Зоряний інтеграл» не випустили до читачів. Багато років нових книжок поетеси майже не друкували.</p></div>
+    <div><b>1977–1979</b><strong>Повернення</strong><p>З'являються «Над берегами вічної ріки» та роман у віршах «Маруся Чурай».</p></div>
+    <div><b>1989</b><strong>«Кольорові миші» в книжці</strong><p>Вірш надруковано у збірці «Вибране» (Київ, видавництво «Дніпро»).</p></div>
+   </div>
+  </div>
+
+  <h3 style="margin-top:30px">Уявімо, як народжувався задум</h3>
+  <div class="how">
+   <article>
+    <svg viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="150" rx="18" fill="#fff1c2"/><use href="#leaf" x="30" y="30" width="70" height="70" color="#e5432d"/><use href="#leaf" x="100" y="55" width="54" height="54" color="#ffb000"/><path d="M160 85H190" stroke="#6b5446" stroke-width="4" stroke-dasharray="6 6"/><path d="M186 76 198 85 186 94" fill="none" stroke="#6b5446" stroke-width="4"/><use href="#mouse" x="205" y="60" width="80" height="46" color="#e5432d"/></svg>
+    <h3>Осінь і листя</h3>
+    <p>Кленове листя восени — найяскравіше, що можна знайти просто під ногами. Склади кілька листочків — і вийде вушко, спинка, хвостик. Саме з такої дитячої гри у вірші народжуються кольорові миші.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="150" rx="18" fill="#c9cdd3"/><path d="M40 130V70L80 40 120 70V130Z" fill="#8e9198"/><path d="M150 130V60H200V130Z" fill="#7a7d84"/><circle cx="175" cy="40" r="16" fill="#7a7d84"/><path d="M175 8V24M168 14H182" stroke="#55585e" stroke-width="4"/><path d="M220 130V80L250 60 280 80V130Z" fill="#8e9198"/><rect x="60" y="90" width="20" height="40" fill="#5a5d62"/></svg>
+    <h3>Чому «давно»</h3>
+    <p>Поетеса перенесла дію в далеке XVII століття, у давній Вишгород під Києвом, коли людей могли судити за «чаклунство». Розповідь про давнину допомагає сказати правду і про свій час: це <strong>алегорія</strong>.</p>
+   </article>
+   <article>
+    <svg viewBox="0 0 300 150" aria-hidden="true"><rect width="300" height="150" rx="18" fill="#8e9198"/><rect x="20" y="30" width="80" height="90" rx="8" fill="#6c6f75"/><rect x="110" y="30" width="80" height="90" rx="8" fill="#6c6f75"/><rect x="200" y="30" width="80" height="90" rx="8" fill="#ffc53d"/><use href="#leaf" x="215" y="45" width="50" height="50" color="#e5432d"/></svg>
+    <h3>Про кого цей вірш</h3>
+    <p>Анна — це кожен, хто бачить світ кольоровим: митець, мрійник, винахідник. Сама Ліна Костенко добре знала, як це — коли твої «кольорові миші», тобто вірші, не подобаються «сірим» начальникам, які їх забороняють.</p>
+   </article>
+  </div>
+  <p class="note">Точних спогадів поетеси про те, як саме вона писала цей вірш, знайти не вдалося, тому розповідь «уявімо» складено з фактів її біографії та з того, як вірш пояснюють учителі й літературознавці. Різні шкільні сайти називають різний рік написання; найраніша публікація, яку вдалося перевірити, — «Вибране» 1989 року (с. 382–383).</p>
+ </div>
+</section>
+
+<!-- МУЛЬТФІЛЬМ -->
+<style>
+#film{background:var(--grey);color:#fff}
+#film h2{color:#ffc53d}
+.stage{max-width:min(1000px,calc((100vh - 60px)*1.55));margin-inline:auto;background:#fff8e6;border-radius:28px;overflow:hidden;border:6px solid #ffc53d;margin-top:18px}
+.stage svg{display:block;width:100%;height:auto}
+.scene{opacity:0;transition:opacity .7s;pointer-events:none}
+.scene.on{opacity:1}
+.cap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;padding:18px 22px;background:#fff8e6;color:#2a1a12}
+.cap h3{margin:0 0 4px;font-size:28px;color:#c4321f}
+.cap p{margin:0;font-size:18px}
+.ctrl{display:flex;gap:8px}
+.ctrl button{width:52px;height:52px;border-radius:50%;border:0;background:#2a1a12;color:#fff;font-size:20px;display:grid;place-items:center}
+.ctrl button:hover{background:#e5432d}
+.bar{height:6px;background:#ffe3a6}.bar i{display:block;height:100%;width:0;background:#e5432d}
+.bar.go i{animation:fill var(--t,8s) linear forwards}
+@keyframes fill{to{width:100%}}
+.dots{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.dots button{min-width:44px;height:44px;border-radius:22px;border:2px solid #ffc53d;background:transparent;color:#fff;font-weight:700}
+.dots button.on{background:#ffc53d;color:#2a1a12}
+.verse{background:#fff8e6;color:#2a1a12;border-top:2px dashed #e5c98a;padding:16px 22px;white-space:pre-line;font-size:18px;line-height:1.55;max-height:260px;overflow:auto;border-radius:0 0 22px 22px}
+.paste{max-width:1000px;margin:22px auto 0;background:#ffffff14;border-radius:20px;padding:14px 18px}
+.paste summary{cursor:pointer;font-weight:900;min-height:44px;display:flex;align-items:center}
+.paste textarea{width:100%;min-height:180px;font:inherit;font-size:16px;border-radius:14px;border:0;padding:12px;margin-top:6px}
+.pbtn{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.paste .big{background:#ffc53d;color:#2a1a12}.paste .ghost{background:transparent;color:#fff;border:2px solid #fff}
+@media(max-width:600px){.cap{grid-template-columns:1fr}.cap p{font-size:16px}}
+/* анімації сцен */
+.on .cloud{animation:cloud 14s linear infinite}
+@keyframes cloud{from{transform:translateX(-60px)}to{transform:translateX(120px)}}
+.on .fall{animation:fall 5s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes fall{0%{transform:translate(0,-60px) rotate(0);opacity:0}10%{opacity:1}100%{transform:translate(60px,260px) rotate(320deg);opacity:0}}
+.on .run{animation:run 4.5s linear infinite}
+@keyframes run{0%{transform:translateX(0);opacity:0}8%{opacity:1}100%{transform:translateX(520px);opacity:1}}
+.on .puff{animation:puff 1.6s ease-out infinite;transform-box:fill-box;transform-origin:left center}
+@keyframes puff{from{transform:scale(.3);opacity:.9}to{transform:scale(1.6) translateX(10px);opacity:0}}
+.on .walk{animation:walk 6s ease-in-out forwards}
+@keyframes walk{from{transform:translateX(-260px)}to{transform:translateX(0)}}
+.on .shake{animation:shake .4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+@keyframes shake{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+.on .pop{animation:pop .6s ease-out both;transform-box:fill-box;transform-origin:center}
+@keyframes pop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+.on .d1{animation-delay:.6s}.on .d2{animation-delay:1.8s}.on .d3{animation-delay:3s}.on .d4{animation-delay:4.2s}.on .d5{animation-delay:5.2s}
+.on .quill{animation:quill .5s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom left}
+@keyframes quill{from{transform:translateX(-10px) rotate(-6deg)}to{transform:translateX(12px) rotate(6deg)}}
+.on .jump{animation:jump 1.6s cubic-bezier(.3,.7,.4,1) both}
+@keyframes jump{0%{transform:translate(-330px,40px)}55%{transform:translate(-120px,-120px)}100%{transform:translate(0,0)}}
+.on .tip{animation:tip .5s 1.5s ease-in both;transform-box:fill-box;transform-origin:bottom right}
+@keyframes tip{to{transform:rotate(-80deg) translate(0,0)}}
+.on .blot{animation:blot 1.8s 1.9s ease-out both;transform-box:fill-box;transform-origin:center}
+@keyframes blot{from{transform:scale(0)}to{transform:scale(1)}}
+.on .twinkle{animation:tw 1.2s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.3}to{opacity:1}}
+</style>
+<section id="film" class="band">
+ <div class="wrap">
+  <h2>Мультфільм «Кольорові миші»</h2>
+  <div class="stage">
+   <svg id="scr" viewBox="0 0 800 450" role="img" aria-label="Мультфільм за віршем">
+    <!-- 1 Давнина -->
+    <g class="scene" id="s0">
+     <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9aa6b2"/><stop offset="1" stop-color="#dfe3e6"/></linearGradient></defs>
+     <rect width="800" height="450" fill="url(#g1)"/>
+     <g class="cloud"><ellipse cx="160" cy="70" rx="70" ry="22" fill="#eef0f2"/><ellipse cx="200" cy="58" rx="40" ry="22" fill="#eef0f2"/><ellipse cx="520" cy="90" rx="80" ry="20" fill="#e6e9ec"/></g>
+     <path d="M0 300Q200 180 420 230T800 210V450H0Z" fill="#7d8a7e"/>
+     <path d="M0 360Q300 330 800 370V450H0Z" fill="#6f8aa0"/>
+     <path d="M0 390Q260 375 800 400" stroke="#9db4c6" stroke-width="4" fill="none"/>
+     <rect x="330" y="140" width="80" height="90" fill="#b7b2a8"/><path d="M325 140 370 100 415 140Z" fill="#8a857c"/><circle cx="370" cy="96" r="20" fill="#a39d6f"/><path d="M370 50V76M360 60H380" stroke="#6e6a48" stroke-width="5"/><rect x="358" y="180" width="24" height="50" rx="12" fill="#6b6660"/>
+     <g fill="#a7a39c"><rect x="140" y="230" width="70" height="50"/><rect x="240" y="245" width="60" height="44"/><rect x="460" y="225" width="70" height="52"/><rect x="560" y="240" width="64" height="46"/></g>
+     <g fill="#6f6b64"><path d="M132 232 175 200 218 232Z"/><path d="M232 247 270 218 308 247Z"/><path d="M452 227 495 194 538 227Z"/><path d="M552 242 592 212 632 242Z"/></g>
+     <g fill="#55524d"><rect x="165" y="250" width="16" height="16"/><rect x="262" y="262" width="14" height="14"/><rect x="486" y="245" width="16" height="16"/><rect x="584" y="258" width="14" height="14"/></g>
+     <path d="M190 300l-10 60M186 318l30-14" stroke="#3a3a3f" stroke-width="5" stroke-linecap="round"/><circle cx="192" cy="292" r="10" fill="#3a3a3f"/><path d="M182 330l20 16" stroke="#3a3a3f" stroke-width="5"/><path d="M200 318l42 -30" stroke="#c7c9cc" stroke-width="3"/>
+     <rect x="560" y="300" width="190" height="70" rx="10" fill="#7a5b44"/><rect x="570" y="310" width="170" height="50" rx="6" fill="#e8d4b0"/><text x="655" y="333" text-anchor="middle" font-family="Pangolin" font-size="20" fill="#3b2a20">Вишгород</text><text x="655" y="353" text-anchor="middle" font-family="Pangolin" font-size="16" fill="#3b2a20">XVII століття</text><rect x="648" y="370" width="14" height="40" fill="#5c4433"/>
+    </g>
+    <!-- 2 Осінній сад -->
+    <g class="scene" id="s1">
+     <defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#fff2c4"/></linearGradient></defs>
+     <rect width="800" height="450" fill="url(#g2)"/>
+     <circle cx="690" cy="80" r="40" fill="#ffd23d"/>
+     <path d="M0 330Q400 300 800 330V450H0Z" fill="#f4b544"/>
+     <path d="M150 340Q165 230 140 130" stroke="#6b3f22" stroke-width="30" fill="none" stroke-linecap="round"/>
+     <circle cx="90" cy="120" r="80" fill="#e5432d"/><circle cx="200" cy="90" r="90" fill="#ff8a1f"/><circle cx="140" cy="40" r="60" fill="#ffc53d"/><circle cx="270" cy="160" r="50" fill="#e5432d"/>
+     <g class="fall"><use href="#leaf" x="250" y="150" width="30" height="30" color="#e5432d"/></g>
+     <g class="fall" style="animation-delay:-1.5s"><use href="#leaf" x="320" y="120" width="26" height="26" color="#ffb000"/></g>
+     <g class="fall" style="animation-delay:-3s"><use href="#leaf" x="200" y="170" width="28" height="28" color="#ff6fae"/></g>
+     <g class="fall" style="animation-delay:-4s"><use href="#leaf" x="380" y="100" width="24" height="24" color="#c4321f"/></g>
+     <use href="#leaf" x="250" y="330" width="40" height="40" color="#c4321f"/><use href="#leaf" x="285" y="340" width="34" height="34" color="#ffd23d"/><use href="#leaf" x="225" y="345" width="30" height="30" color="#19b39a"/>
+     <use href="#anna" x="300" y="200" width="78" height="170"/>
+     <g class="puff"><circle cx="372" cy="296" r="8" fill="#fff" opacity=".8"/><circle cx="386" cy="290" r="6" fill="#fff" opacity=".7"/></g>
+     <g class="run"><g class="bob"><use href="#mouse" x="360" y="350" width="80" height="44" color="#e5432d"/></g></g>
+     <g class="run" style="animation-delay:-1.1s"><g class="bob"><use href="#mouse" x="360" y="370" width="66" height="38" color="#2f9bff"/></g></g>
+     <g class="run" style="animation-delay:-2.2s"><g class="bob"><use href="#mouse" x="360" y="358" width="72" height="40" color="#19b39a"/></g></g>
+     <g class="run" style="animation-delay:-3.3s"><g class="bob"><use href="#mouse" x="360" y="376" width="60" height="34" color="#ff6fae"/></g></g>
+    </g>
+    <!-- 3 Сусід веде до суду -->
+    <g class="scene" id="s2">
+     <rect width="800" height="450" fill="#b9bdc2"/>
+     <g fill="#9a9ea4"><rect x="0" y="90" width="180" height="260"/><rect x="560" y="60" width="240" height="290"/></g>
+     <g fill="#85898f"><rect x="30" y="130" width="40" height="50"/><rect x="110" y="130" width="40" height="50"/><rect x="30" y="220" width="40" height="50"/><rect x="110" y="220" width="40" height="50"/></g>
+     <path d="M600 350V200Q600 150 650 150Q700 150 700 200V350Z" fill="#5c4433"/><circle cx="688" cy="260" r="6" fill="#c9a85a"/>
+     <rect x="590" y="100" width="120" height="34" rx="6" fill="#6c6f75"/><text x="650" y="124" text-anchor="middle" font-family="Pangolin" font-size="22" fill="#eee">Суд</text>
+     <path d="M0 350H800V450H0Z" fill="#8a8d92"/>
+     <g stroke="#7a7d82" stroke-width="3"><path d="M0 380H800M0 415H800"/><path d="M60 350v30M180 350v30M300 350v30M420 350v30M540 350v30M660 350v30M120 380v35M240 380v35M360 380v35M480 380v35M600 380v35M720 380v35"/></g>
+     <g class="walk">
+      <g class="shake"><use href="#nei" x="380" y="190" width="100" height="190"/></g>
+      <path d="M386 268 350 282" stroke="#7a5b44" stroke-width="10" stroke-linecap="round"/>
+      <use href="#leaf" x="452" y="250" width="30" height="30" color="#c4321f"/><use href="#leaf" x="466" y="262" width="24" height="24" color="#ffb000"/>
+      <use href="#sad" x="300" y="250" width="60" height="130"/>
+      <g stroke="#e5432d" stroke-width="4" stroke-linecap="round"><path d="M476 196l14-12M484 214l18-4M470 182l6-16"/></g>
+     </g>
+    </g>
+    <!-- 4 Скарга сусіда -->
+    <g class="scene" id="s3">
+     <use href="#hall" width="800" height="450"/>
+     <use href="#judge" x="250" y="150" width="120" height="200"/>
+     <rect x="160" y="270" width="320" height="24" fill="#4e3a2c"/><rect x="180" y="294" width="280" height="80" fill="#5e4636"/>
+     <use href="#leaf" x="250" y="244" width="30" height="30" color="#c4321f"/><use href="#leaf" x="285" y="250" width="26" height="26" color="#e5432d"/><use href="#leaf" x="315" y="246" width="28" height="28" color="#ffb000"/>
+     <g class="shake"><use href="#nei" x="500" y="190" width="100" height="190"/></g>
+     <path d="M540 260 500 240" stroke="#7a5b44" stroke-width="10" stroke-linecap="round"/>
+     <g class="pop d1"><ellipse cx="560" cy="110" rx="150" ry="80" fill="#fff"/><circle cx="560" cy="200" r="10" fill="#fff"/><circle cx="572" cy="222" r="6" fill="#fff"/>
+      <rect x="450" y="110" width="200" height="40" rx="10" fill="#cfe7ff"/><circle cx="480" cy="110" r="16" fill="#f6c9a0"/><circle cx="530" cy="108" r="16" fill="#f6c9a0"/><circle cx="580" cy="110" r="16" fill="#f6c9a0"/><path d="M473 108h8M523 106h8M573 108h8" stroke="#2a1a12" stroke-width="2"/><text x="640" y="80" font-family="Pangolin" font-size="22" fill="#6b5446">z z z</text>
+      <g class="twinkle"><use href="#mouse" x="470" y="56" width="50" height="28" color="#e5432d"/><use href="#mouse" x="530" y="46" width="44" height="26" color="#2f9bff"/><use href="#mouse" x="590" y="130" width="46" height="26" color="#19b39a"/></g>
+     </g>
+     <rect x="20" y="342" width="110" height="14" fill="#4e3a2c"/><use href="#sad" x="40" y="250" width="56" height="122"/>
+    </g>
+    <!-- 5 Допит -->
+    <g class="scene" id="s4">
+     <use href="#hall" width="800" height="450"/>
+     <use href="#judge" x="250" y="150" width="120" height="200"/>
+     <rect x="160" y="270" width="320" height="24" fill="#4e3a2c"/><rect x="180" y="294" width="280" height="80" fill="#5e4636"/>
+     <g class="pop d1"><circle cx="110" cy="110" r="64" fill="#fff"/><path d="M80 150 140 74" stroke="#7a5b44" stroke-width="6"/><path d="M70 160 86 134 100 150Z" fill="#c9a85a"/><rect x="118" y="70" width="34" height="50" fill="#8e9198"/><g class="pop d4"><path d="M70 70 150 150M150 70 70 150" stroke="#e5432d" stroke-width="9" stroke-linecap="round"/></g></g>
+     <g class="pop d2"><circle cx="270" cy="70" r="56" fill="#fff"/><path d="M270 34l10 24 26 2-20 17 7 26-23-14-23 14 7-26-20-17 26-2Z" fill="#ffd23d"/><g class="pop d4"><path d="M236 36 304 104M304 36 236 104" stroke="#e5432d" stroke-width="9" stroke-linecap="round"/></g></g>
+     <g class="pop d3"><circle cx="430" cy="90" r="58" fill="#fff"/><path d="M398 112Q396 72 430 70Q462 70 462 108Z" fill="#d6a15a"/><circle cx="458" cy="90" r="12" fill="#fff"/><g class="pop d4"><path d="M396 56 464 124M464 56 396 124" stroke="#e5432d" stroke-width="9" stroke-linecap="round"/></g></g>
+     <use href="#nei" x="520" y="190" width="100" height="190"/>
+     <path d="M536 262 510 232M604 262 630 232" stroke="#7a5b44" stroke-width="10" stroke-linecap="round"/>
+     <g class="pop d5"><rect x="560" y="120" width="230" height="64" rx="18" fill="#fff"/><path d="M590 184 580 204 610 184Z" fill="#fff"/><text x="675" y="148" text-anchor="middle" font-family="Pangolin" font-size="20" fill="#2a1a12">Шкоди нема…</text><text x="675" y="172" text-anchor="middle" font-family="Pangolin" font-size="20" fill="#c4321f">але вони яскраві!</text></g>
+    </g>
+    <!-- 6 Вирок -->
+    <g class="scene" id="s5">
+     <use href="#hall" width="800" height="450"/>
+     <rect width="800" height="450" fill="#777" opacity=".25"/>
+     <use href="#judge" x="250" y="150" width="120" height="200"/>
+     <rect x="160" y="270" width="320" height="24" fill="#4e3a2c"/><rect x="180" y="294" width="280" height="80" fill="#5e4636"/>
+     <rect x="250" y="236" width="150" height="36" fill="#f3f0e6" transform="rotate(-4 325 254)"/><text x="300" y="260" font-family="Pangolin" font-size="20" fill="#333" transform="rotate(-4 325 254)">ВИРОК</text>
+     <g class="quill"><path d="M370 250 410 180Q420 172 418 186L376 252Z" fill="#e8e8e8"/></g>
+     <rect x="420" y="230" width="26" height="40" rx="4" fill="#26262b"/>
+     <rect x="30" y="342" width="120" height="14" fill="#4e3a2c"/><use href="#sad" x="60" y="250" width="56" height="122"/>
+     <use href="#nei" x="520" y="190" width="100" height="190"/>
+     <text x="560" y="420" font-family="Pangolin" font-size="22" fill="#e9e9e9">Усе сіре…</text>
+    </g>
+    <!-- 7 Кіт -->
+    <g class="scene" id="s6">
+     <use href="#hall" width="800" height="450"/>
+     <use href="#judge" x="250" y="150" width="120" height="200"/>
+     <rect x="160" y="270" width="320" height="24" fill="#4e3a2c"/><rect x="180" y="294" width="280" height="80" fill="#5e4636"/>
+     <rect x="250" y="236" width="150" height="36" fill="#f3f0e6" transform="rotate(-4 325 254)"/><text x="300" y="260" font-family="Pangolin" font-size="20" fill="#333" transform="rotate(-4 325 254)">ВИРОК</text>
+     <g class="blot"><path d="M330 254c-30-20-60 8-40 26-30 14 10 40 30 22 14 24 50 6 36-16 30-6 20-40-6-30-4-14-24-16-20-2Z" fill="#111"/></g>
+     <g class="tip"><rect x="420" y="230" width="26" height="40" rx="4" fill="#26262b"/></g>
+     <g class="jump"><use href="#cat" x="400" y="190" width="110" height="88"/></g>
+     <g class="pop d4"><text x="520" y="200" font-family="Pangolin" font-size="40" fill="#ff8a1f">Няв!</text></g>
+     <rect x="30" y="342" width="120" height="14" fill="#4e3a2c"/><use href="#anna" x="60" y="250" width="56" height="122"/>
+     <g class="pop d5"><use href="#mouse" x="130" y="390" width="60" height="34" color="#e5432d"/><use href="#mouse" x="200" y="400" width="54" height="30" color="#2f9bff"/><use href="#mouse" x="690" y="392" width="60" height="34" color="#19b39a"/><use href="#leaf" x="620" y="380" width="40" height="40" color="#ffb000"/></g>
+    </g>
+   </svg>
+   <div class="bar" id="bar"><i></i></div>
+   <div class="cap">
+    <div aria-live="polite"><h3 id="ct"></h3><p id="cx"></p></div>
+    <div class="ctrl">
+     <button id="pv" aria-label="Попередня сцена">&#9664;&#9664;</button>
+     <button id="pp" aria-label="Пауза">&#10074;&#10074;</button>
+     <button id="nx" aria-label="Наступна сцена">&#9654;&#9654;</button>
+    </div>
+   </div>
+   <div class="verse" id="vs" hidden></div>
+  </div>
+  <div class="dots" id="dots"></div>
+  <details class="paste">
+   <summary>Додати текст вірша до мультфільму</summary>
+   <p>Вставте сюди текст вірша з підручника чи збірки. Його буде поділено на сім частин, і кожна з'явиться під своєю сценою. Текст зберігається лише в цьому браузері.</p>
+   <textarea id="vt" placeholder="Вставте текст вірша…"></textarea>
+   <div class="pbtn"><button class="big" id="vsave">Показати в мультфільмі</button><button class="big ghost" id="vclr">Прибрати текст</button></div>
+  </details>
+ </div>
+</section>
+
+<!-- ВІКТОРИНА -->
+<style>
+#quiz{background:var(--red);color:#fff}
+.qbox{background:var(--card);color:var(--ink);border-radius:28px;padding:clamp(20px,4vw,40px);margin-top:20px;display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:30px;align-items:start}
+.qbox svg{width:100%;height:auto}
+.qn{font-weight:900;color:var(--red);margin:0 0 4px}
+.qq{font-family:Pangolin,cursive;font-size:clamp(24px,3.2vw,32px);line-height:1.2;margin:0 0 18px}
+.opts{display:grid;gap:10px}
+.opts button{text-align:left;padding:14px 18px;border-radius:16px;border:3px solid var(--line);background:var(--bg);color:var(--ink);font-size:17px;min-height:52px}
+.opts button:hover:not(:disabled){border-color:#ffb000}
+.opts button.ok{background:#d9f7e9;border-color:#19b39a;color:#0d4d3a}
+.opts button.no{background:#ffe0da;border-color:#e5432d;color:#7a1f0e}
+.opts button:disabled{cursor:default}
+.fb{min-height:28px;margin:14px 0 0;font-weight:700}
+.qnav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+.big{background:var(--ink);color:var(--bg);border:0;border-radius:30px;padding:12px 26px;min-height:48px;font-weight:900}
+.big:hover{background:#ffb000;color:#2a1a12}
+.track{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.track span{width:26px;height:26px;border-radius:50%;background:#ffffff40;display:grid;place-items:center;font-size:13px;font-weight:900}
+.track span.ok{background:#19b39a}.track span.no{background:#2a1a12}.track span.cur{outline:3px solid #fff}
+@media(max-width:700px){.qbox{grid-template-columns:1fr}.qbox>svg{display:none}}
+</style>
+<section id="quiz" class="band">
+ <div class="wrap">
+  <h2>Вікторина: 12 запитань</h2>
+  <p>Перевір, наскільки уважно ти читав. Обирай відповідь — одразу побачиш, чи влучив.</p>
+  <div class="track" id="trk"></div>
+  <div class="qbox" id="qb">
+   <div id="qa"></div>
+   <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#ffc53d"/><use href="#leaf" x="30" y="20" width="140" height="140" color="#e5432d"/><use href="#mouse" x="40" y="120" width="120" height="66" color="#2f9bff"/></svg>
+  </div>
+ </div>
+</section>
+
+<!-- ТВОРЧІ ЗАВДАННЯ -->
+<style>
+#tasks{background:var(--teal);color:#fff}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px;margin-top:22px}
+.tg article{background:var(--card);color:var(--ink);border-radius:26px;padding:22px}
+.tg h3{color:var(--red)}
+.tg svg.ic{width:64px;height:64px;float:right;margin:0 0 8px 10px}
+.tg textarea,.tg input[type=text]{width:100%;font:inherit;font-size:16px;border:3px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--bg);color:var(--ink);margin-top:8px}
+.tg textarea{min-height:110px;resize:vertical}
+.tg ul{padding-left:20px;margin:.4em 0}
+.maker{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;align-items:center}
+.sw{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.sw button{width:44px;height:44px;border-radius:50%;border:4px solid transparent}
+.sw button.on{border-color:var(--ink)}
+.lane{background:light-dark(#fff1c2,#3a2c10);border-radius:20px;overflow:hidden;position:relative;height:160px}
+.lane svg{position:absolute;left:0;bottom:16px;width:130px;height:74px;transition:transform 2.4s cubic-bezier(.5,0,.3,1)}
+.lane .nm{position:absolute;top:12px;left:16px;font-family:Pangolin,cursive;font-size:24px}
+.lane.go svg{transform:translateX(calc(var(--w) - 140px))}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.roles span{background:var(--sun);color:var(--ink);border-radius:20px;padding:4px 12px;font-weight:700;font-size:15px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.cmp div{border-radius:14px;padding:10px;font-size:15px}
+footer{background:var(--grey);color:#ddd;font-size:15px}
+footer a{color:#ffc53d}
+@media(max-width:760px){.maker{grid-template-columns:1fr}}
+</style>
+<section id="tasks" class="band">
+ <div class="wrap">
+  <h2>Творчі завдання</h2>
+  <p>Обери кілька завдань — або всі одразу. Те, що ти напишеш у полях, залишиться на сторінці, поки ти її не закриєш, тож можна писати чернетку тут, а потім переписати в зошит.</p>
+  <div class="tg">
+   <article class="maker">
+    <div>
+     <h3>1. Оживи свою кольорову мишу</h3>
+     <p>Обери колір листочка, дай мишці ім'я і, як Анна, «дмухни» на неї кнопкою.</p>
+     <div class="sw" id="sw"></div>
+     <label for="mn">Ім'я мишки</label>
+     <input type="text" id="mn" maxlength="24" value="Багрянка">
+     <p><button class="big" id="go" style="margin-top:12px">Дмухнути!</button></p>
+    </div>
+    <div class="lane" id="lane"><span class="nm" id="mnl">Багрянка</span><svg viewBox="0 0 90 50" aria-hidden="true"><use href="#mouse" id="mu" color="#e5432d"/></svg></div>
+   </article>
+   <article>
+    <svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="6" width="44" height="54" rx="6" fill="#ffc53d"/><path d="M16 20H44M16 30H44M16 40H34" stroke="#7a1f0e" stroke-width="4" stroke-linecap="round"/><path d="M44 54 58 30" stroke="#2a1a12" stroke-width="6" stroke-linecap="round"/></svg>
+    <h3>2. Допиши кінцівку</h3>
+    <p>Поетеса не каже, чим закінчився суд, коли кіт залив вирок чорнилом. Придумай, що сталося далі з Анною, сусідом і суддею (5–7 речень).</p>
+    <label for="t2">Моя кінцівка</label>
+    <textarea id="t2" placeholder="Коли чорнило розтеклося по папері…"></textarea>
+   </article>
+   <article>
+    <svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="14" width="52" height="38" rx="6" fill="#2f9bff"/><path d="M6 18 32 36 58 18" stroke="#fff" stroke-width="4" fill="none"/></svg>
+    <h3>3. Лист Анні</h3>
+    <p>Напиши Анні листа з нашого часу. Підтримай її, розкажи, чому її кольорові миші важливі, і що ти сам любиш створювати.</p>
+    <label for="t3">Мій лист</label>
+    <textarea id="t3" placeholder="Дорога Анно!"></textarea>
+   </article>
+   <article>
+    <svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="10" width="26" height="44" rx="6" fill="#8e9198"/><rect x="34" y="10" width="26" height="44" rx="6" fill="#ff8a1f"/><circle cx="47" cy="32" r="8" fill="#e5432d"/></svg>
+    <h3>4. Сірий і кольоровий світ</h3>
+    <p>Перечитай вірш і випиши в дві колонки: що в ньому сіре, а що кольорове. Зроби висновок: чому поетеса так «розфарбувала» свій вірш?</p>
+    <div class="cmp"><div style="background:#d7d9dc;color:#333"><b>Сіре:</b> день, …</div><div style="background:#ffd9a8;color:#5a2a0a"><b>Кольорове:</b> листя, …</div></div>
+    <label for="t4">Мій висновок</label>
+    <textarea id="t4" placeholder="Поетеса протиставляє…"></textarea>
+   </article>
+   <article>
+    <svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6 40 24 58 24 44 36 50 56 32 44 14 56 20 36 6 24 24 24Z" fill="#ffd23d"/></svg>
+    <h3>5. Сенкан «Анна»</h3>
+    <ul><li>1 рядок — Анна</li><li>2 — два прикметники</li><li>3 — три дієслова</li><li>4 — речення з чотирьох слів</li><li>5 — одне слово-підсумок</li></ul>
+    <label for="t5">Мій сенкан</label>
+    <textarea id="t5" placeholder="Анна.&#10;Тиха, …"></textarea>
+   </article>
+   <article>
+    <svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="30" r="14" fill="#ffc53d"/><circle cx="42" cy="30" r="14" fill="#ff6fae"/><path d="M16 28h4M24 28h4M36 28h4M44 28h4" stroke="#2a1a12" stroke-width="3"/><path d="M16 36q6 5 12 0M38 38q4-4 8 0" stroke="#2a1a12" stroke-width="2.5" fill="none"/></svg>
+    <h3>6. Інсценізація</h3>
+    <p>Розіграйте сцену суду в класі. Подумайте, як кожен персонаж говорить і рухається. Анна не каже жодного слова — як показати її почуття без слів?</p>
+    <div class="roles"><span>Автор</span><span>Анна</span><span>Сусід</span><span>Суддя</span><span>Писар</span><span>Кольоровий кіт</span></div>
+   </article>
+   <article>
+    <svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="8" width="52" height="48" rx="8" fill="#19b39a"/><use href="#leaf" x="14" y="14" width="36" height="36" color="#ffd23d"/></svg>
+    <h3>7. Аплікація з листя</h3>
+    <p>Збери сухе кольорове листя (або виріж його з кольорового паперу) і склади з нього свою мишку чи іншу тваринку. Підпиши роботу рядком із вірша, який тобі найбільше сподобався.</p>
+   </article>
+   <article>
+    <svg class="ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M8 14h40v26H24l-12 10V40H8Z" fill="#ff8a1f"/><path d="M30 26h26v22h-4v8l-10-8H30Z" fill="#2f9bff"/></svg>
+    <h3>8. Поміркуймо разом</h3>
+    <ul><li>Хто такі «кольорові миші» в нашому житті? Чи бувають вони у тебе?</li><li>Чому сусідові заважали миші, які нічого не зіпсували?</li><li>Що символізує кольоровий кіт?</li><li>Чи легко бути не таким, як усі?</li></ul>
+    <label for="t8">Мої думки</label>
+    <textarea id="t8" placeholder="Я думаю, що…"></textarea>
+   </article>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <p>Матеріал для уроку української літератури в 6 класі. Біографічні дати взято з відкритих джерел; мультфільм переказує вірш своїми словами, а оригінал читайте в підручнику або збірці Ліни Костенко «Вибране» (Київ: Дніпро, 1989).</p>
+ </div>
+</footer>
+
+<script>
+{
+/* ---------- мультфільм ---------- */
+const caps=[
+ ["Давно-давно","Понад триста років тому, у XVII столітті, у давньому Вишгороді біля Дніпра. Тоді чоловіки носили шпаги, а людей, яких вважали чаклунами, суворо карали."],
+ ["Осінній сад","Десятирічна Анна збирає жовте й багряне кленове листя. Складає листочок до листочка, двічі дмухне — і кольорові миші біжать!"],
+ ["До суду","Розлючений сусід веде Анну до суду. У руці в нього кілька кленових листочків — це «доказ» її чаклунства."],
+ ["Скарга сусіда","Сусід скаржиться судді: його діти більше не граються своїми іграшками, а вночі їм сняться кольорові миші."],
+ ["Допит","Суддя в чорній мантії розпитує: чи літала дівчинка вночі, чи гасила зорі, чи згризли миші сухарі? Ні! Миші нічого не зіпсували. Але сусіда дратує, що вони такі яскраві."],
+ ["Вирок","Писар уже пише вирок. Анна мовчки сидить на лаві. Сірий день, сірий сусід, сірі стіл і двері — усе навколо сіре."],
+ ["Кольоровий кіт","Раптом з'являється кольоровий кіт: «Няв!» — і чорнило заливає вирок. Чим усе скінчилося, поетеса не розповідає. А як думаєш ти?"]
+];
+const T=8000,sc=[...document.querySelectorAll('.scene')],ct=document.getElementById('ct'),cx=document.getElementById('cx'),bar=document.getElementById('bar'),pp=document.getElementById('pp'),dots=document.getElementById('dots');
+dots.innerHTML=caps.map((c,i)=>`<button data-i="${i}" aria-label="Сцена ${i+1}: ${c[0]}">${i+1}</button>`).join('');
+let cur=0,play=true,tm;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce)play=false;
+function show(n){
+ cur=(n+caps.length)%caps.length;
+ sc.forEach((s,i)=>s.classList.toggle('on',i===cur));
+ ct.textContent=caps[cur][0];cx.textContent=caps[cur][1];verse();
+ dots.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('on',i===cur));
+ clearTimeout(tm);bar.classList.remove('go');void bar.offsetWidth;
+ if(play){const d=parts[cur]?Math.max(T,parts[cur].split('\n').length*2600):T;bar.style.setProperty('--t',d+'ms');bar.classList.add('go');tm=setTimeout(()=>show(cur+1),d)}
+}
+const vs=document.getElementById('vs'),vt=document.getElementById('vt');let parts=[];
+function split(t){const L=t.split(/\r?\n/);const idx=[];L.forEach((l,i)=>{if(l.trim())idx.push(i)});if(!idx.length)return[];const n=caps.length,per=Math.ceil(idx.length/n),out=[];for(let k=0;k<n;k++){const a=idx[k*per],b=idx[Math.min((k+1)*per,idx.length)-1];out.push(a===undefined?'':L.slice(a,b+1).join('\n').trim())}return out}
+function verse(){const t=parts[cur]||'';vs.hidden=!t;vs.textContent=t;vs.scrollTop=0}
+function loadV(t){parts=split(t||'');verse()}
+try{const t=localStorage.getItem('km-verse');if(t){vt.value=t;parts=split(t)}}catch(e){}
+document.getElementById('vsave').addEventListener('click',()=>{loadV(vt.value);try{localStorage.setItem('km-verse',vt.value)}catch(e){}document.getElementById('film').scrollIntoView()});
+document.getElementById('vclr').addEventListener('click',()=>{vt.value='';loadV('');try{localStorage.removeItem('km-verse')}catch(e){}});
+function setPlay(v){play=v;pp.innerHTML=v?'&#10074;&#10074;':'&#9654;';pp.setAttribute('aria-label',v?'Пауза':'Відтворити');show(cur)}
+pp.addEventListener('click',()=>setPlay(!play));
+document.getElementById('nx').addEventListener('click',()=>show(cur+1));
+document.getElementById('pv').addEventListener('click',()=>show(cur-1));
+dots.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+setPlay(play);
+
+/* ---------- вікторина ---------- */
+const Q=[
+ ["У якому місті відбувається дія вірша?",["У Києві","У Вишгороді","У Полтаві","У Чернігові"],1,"Анну судять у давньому Вишгороді."],
+ ["Коли відбуваються події?",["У наш час","У «шістсот якомусь році», понад три століття тому","Під час Другої світової війни","У княжу добу, у X столітті"],1,"Поетеса каже, що це було дуже давно — у XVII столітті."],
+ ["Скільки років було Анні?",["Шість","Приблизно десять","Чотирнадцять","Сімнадцять"],1,"Анні було, може, десять років."],
+ ["З чого Анна робила кольорових мишей?",["З кольорового паперу","З глини","Із жовтого сухого кленового листя","З клаптиків тканини"],2,"Миші були з осіннього листя."],
+ ["Як Анна «оживляла» мишей?",["Казала чарівне слово","Двічі на них дмухала","Поливала водою","Клала на сонце"],1,"Складе листочок до листочка, двічі хукне — і миші біжать."],
+ ["Хто привів Анну до суду?",["Її мама","Сусід","Писар","Місцевий священник"],1,"Розлючений сусід сам привів дівчинку до суддів."],
+ ["Що поклали на стіл як доказ?",["Мітлу","Кілька багряних кленових листочків","Мертву мишу","Книжку з заклинаннями"],1,"Доказом стало останнє листя з кленових гілок."],
+ ["На що схоже осіннє сонце за вікном суду?",["На золоту монету","На недозріле кисле яблуко","На помаранчевий м'яч","На свічку"],1,"Сонце порівняно з яблуком-недоквасом — це порівняння."],
+ ["На що скаржився сусід?",["Миші з'їли його зерно","Його діти не граються іграшками, і їм сняться кольорові миші","Миші прогризли підлогу","Анна вкрала його листя"],1,"Дітей ніби «збили з пуття»: тепер вони мріють про кольорових мишей."],
+ ["Чи зробили миші якусь шкоду господарству?",["Так, згризли сухарі","Так, прогризли нірку","Ні, нічого не зіпсували","Так, налякали худобу"],2,"Сусід сам визнає, що шкоди не було — його дратує лише те, що миші яскраві."],
+ ["Як поводиться Анна на суді?",["Голосно плаче","Сперечається з суддею","Мовчки тихо сидить на лаві","Тікає з суду"],2,"Анна не каже жодного слова — її мовчання говорить більше за слова."],
+ ["Хто з'являється наприкінці вірша і що він робить?",["Ангел, що забирає Анну","Кольоровий кіт, що заливає вирок чорнилом","Мама Анни, що просить пробачення","Король, що скасовує суд"],1,"Кольоровий кіт нявкає й заливає вирок чорнилом, тому вирок так і не прозвучав."]
+];
+let qi=0,ans=Array(Q.length).fill(null);
+const qa=document.getElementById('qa'),trk=document.getElementById('trk');
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function drawTrack(){trk.innerHTML=Q.map((q,i)=>`<span class="${ans[i]===null?'':(ans[i]===q[2]?'ok':'no')} ${i===qi?'cur':''}">${i+1}</span>`).join('')}
+function drawQ(){
+ drawTrack();
+ if(qi>=Q.length){
+  const s=ans.filter((a,i)=>a===Q[i][2]).length;
+  const m=s>=11?'Чудово! Ти справжній знавець вірша.':s>=8?'Дуже добре! Перечитай вірш, щоб не пропустити жодної деталі.':s>=5?'Непогано, але варто ще раз уважно прочитати вірш.':'Прочитай вірш ще раз і спробуй знову — у тебе вийде!';
+  qa.innerHTML=`<p class="qn">Результат</p><p class="qq">${s} з ${Q.length}</p><p>${m}</p><div class="qnav"><button class="big" id="rs">Пройти ще раз</button></div>`;
+  return;
+ }
+ const q=Q[qi],a=ans[qi];
+ qa.innerHTML=`<p class="qn">Запитання ${qi+1} з ${Q.length}</p><p class="qq">${esc(q[0])}</p><div class="opts">${q[1].map((o,i)=>`<button data-o="${i}" ${a!==null?'disabled':''} class="${a===null?'':(i===q[2]?'ok':(i===a?'no':''))}">${esc(o)}</button>`).join('')}</div><p class="fb">${a===null?'':(a===q[2]?'Правильно! ':'Не зовсім. ')+esc(q[3])}</p><div class="qnav">${qi>0?'<button class="big" id="qp">Назад</button>':''}${a!==null?`<button class="big" id="qn">${qi===Q.length-1?'Мій результат':'Далі'}</button>`:''}</div>`;
+}
+qa.addEventListener('click',e=>{
+ const o=e.target.closest('[data-o]');
+ if(o&&ans[qi]===null){ans[qi]=+o.dataset.o;drawQ();return}
+ if(e.target.id==='qn'){qi++;drawQ()}
+ if(e.target.id==='qp'){qi--;drawQ()}
+ if(e.target.id==='rs'){qi=0;ans=Array(Q.length).fill(null);drawQ()}
+});
+drawQ();
+
+/* ---------- мишка ---------- */
+const cols=['#e5432d','#ffb000','#2f9bff','#19b39a','#ff6fae','#8bc34a','#9b5de5'];
+const sw=document.getElementById('sw'),mu=document.getElementById('mu'),lane=document.getElementById('lane'),mn=document.getElementById('mn'),mnl=document.getElementById('mnl');
+sw.innerHTML=cols.map((c,i)=>`<button data-c="${c}" aria-label="Колір ${i+1}" style="background:${c}" class="${i?'':'on'}"></button>`).join('');
+sw.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sw.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));mu.setAttribute('color',b.dataset.c)});
+mn.addEventListener('input',()=>{mnl.textContent=mn.value||'Мишка'});
+document.getElementById('go').addEventListener('click',()=>{
+ lane.style.setProperty('--w',lane.clientWidth+'px');
+ lane.classList.toggle('go');
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
